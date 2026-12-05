@@ -79,7 +79,7 @@ six==1.16.0
 SQLAlchemy==2.0.49
 systemd-python==234
 tomli==2.4.0
-Twisted==22.1.0
+Twisted==26.10.0rc1
 typing_extensions==4.15.0
 tzdata==2026.1
 ubuntu-pro-client==8001
